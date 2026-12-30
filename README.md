@@ -10,18 +10,29 @@
 
 </div>
 
+<div align="center">
+
+![Network Engineer Banner](assets/network-engineer-profile.svg)
+
+![Network Engineering Core Domains](assets/network-focus.svg)
+
+</div>
+
+## Network Engineering Flow
+
+<div align="center">
+
+![Animated Network Engineering Flow](assets/network-engineering-flow.svg)
+
+![Animated Network Telemetry](assets/network-telemetry.svg)
+
+</div>
+
 ## Ringkasan
 
 Profil ini berfokus pada perancangan, konfigurasi, pengujian, dan pemeliharaan jaringan. Saya tertarik membangun jaringan yang aman, terukur, mudah dipantau, dan dapat diotomatisasi.
 
 > Tujuan: mengembangkan kompetensi network engineering dari dasar LAN/WAN sampai enterprise infrastructure, observability, dan network automation.
-
-## Network Engineering Flow
-
-```text
-Requirements → Network Design → Lab Simulation → Configuration →
-Validation → Monitoring → Troubleshooting → Documentation
-```
 
 1. **Requirements** — kebutuhan pengguna, bandwidth, availability, keamanan, dan growth.
 2. **Design** — IP addressing, VLAN, routing, redundancy, dan segmentation.
