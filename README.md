@@ -1,70 +1,83 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vn002-tech/vn002-tech/main/assets/ai-engineer-profile.svg?cachebust=1787581477" width="100%" alt="VAN — AI Engineer Banner" />
+# VAN · Network Engineer
 
-<br/><br/>
+[![GitHub](https://img.shields.io/badge/GitHub-vn002--tech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vn002-tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![Email](https://img.shields.io/badge/Email-Contact-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wahidivansaputra@gmail.com)
 
-<!-- Animated Typing SVG (Radiant Warm Amber Gold Typography — 100% High Contrast on Dark Mode) -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=FBBF24&center=true&vCenter=true&width=760&lines=AI+Engineering+%7C+Machine+Learning+%26+Data+Science;LLMs+%C2%B7+RAG+%C2%B7+Deep+Learning+%26+AI+Automation;Python+%7C+PyTorch+%7C+Scikit-learn+%7C+FastAPI+%7C+Docker;From+Data+Pipelines+to+Production-Ready+AI+Systems" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<!-- Action & Contact Badges -->
-<a href="https://github.com/vn002-tech"><img src="https://img.shields.io/badge/GitHub-vn002--tech-1E293B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
-&nbsp;
-<a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-&nbsp;
-<a href="mailto:wahidivansaputra@gmail.com"><img src="https://img.shields.io/badge/Email-wahidivansaputra-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<br/><br/>
-
-<!-- 4-Pillar Core AI Engineering Matrix SVG Card -->
-<img src="https://raw.githubusercontent.com/vn002-tech/vn002-tech/main/assets/ai-pillars.svg?cachebust=1787581477" width="100%" alt="4-Pillar Core AI Engineering Domains" />
+**Network Engineering · Routing & Switching · Network Automation · Infrastructure Monitoring**
 
 </div>
 
----
+## Ringkasan
 
-### End-to-End AI Engineering Architecture
+Profil ini berfokus pada perancangan, konfigurasi, pengujian, dan pemeliharaan jaringan. Saya tertarik membangun jaringan yang aman, terukur, mudah dipantau, dan dapat diotomatisasi.
+
+> Tujuan: mengembangkan kompetensi network engineering dari dasar LAN/WAN sampai enterprise infrastructure, observability, dan network automation.
+
+## Network Engineering Flow
+
+```text
+Requirements → Network Design → Lab Simulation → Configuration →
+Validation → Monitoring → Troubleshooting → Documentation
+```
+
+1. **Requirements** — kebutuhan pengguna, bandwidth, availability, keamanan, dan growth.
+2. **Design** — IP addressing, VLAN, routing, redundancy, dan segmentation.
+3. **Lab** — validasi topologi dengan Cisco Packet Tracer, GNS3, atau EVE-NG.
+4. **Configuration** — implementasi switch, router, firewall, dan layanan jaringan.
+5. **Validation** — ping, traceroute, routing table, VLAN, DHCP, DNS, dan failover test.
+6. **Monitoring** — traffic, latency, packet loss, CPU/memory, interface health, dan syslog.
+7. **Troubleshooting** — isolasi layer 1 sampai layer 7 dengan metode systematic.
+8. **Documentation** — topology, addressing plan, config backup, change log, dan runbook.
+
+## Core Skills
+
+| Area | Teknologi / Kompetensi |
+|---|---|
+| Switching | VLAN, trunking, STP, EtherChannel, LACP, spanning-tree troubleshooting |
+| Routing | Static routing, OSPF, RIP, EIGRP, route redistribution, path selection |
+| WAN & Edge | DHCP, DNS, NAT, ACL, VPN, firewall rules, WAN failover |
+| Network Services | IPv4 subnetting, IPv6 basics, DHCP, DNS, NTP, syslog |
+| Automation | Python, Netmiko, NAPALM, Ansible, config templating, API |
+| Monitoring | SNMP, Prometheus, Grafana, NetFlow, syslog, packet capture |
+| Tools | Cisco Packet Tracer, GNS3, Wireshark, Linux, Git, Docker |
+
+## Lab & Project Focus
+
+- **Enterprise LAN Lab** — VLAN, inter-VLAN routing, DHCP relay, ACL, dan trunk design.
+- **OSPF Redundancy Lab** — multi-area OSPF, route summarization, failover, dan convergence test.
+- **WAN/NAT Lab** — static NAT, PAT, ACL, VPN, dan internet-edge policy.
+- **Network Automation** — backup konfigurasi, compliance check, dan change deployment dengan Python/Ansible.
+- **Monitoring Lab** — SNMP, syslog, Grafana dashboard, alerting, latency, dan packet-loss monitoring.
+- **Troubleshooting Practice** — isolation scenario untuk STP loop, routing issue, DHCP failure, ACL denial, dan DNS problem.
+
+## Troubleshooting Method
+
+```text
+Define symptom → Verify scope → Check physical/logical layer →
+Review configuration & logs → Test hypothesis → Apply fix →
+Validate → Document root cause
+```
+
+## Learning Roadmap
+
+- [ ] TCP/IP deep dive dan IPv4/IPv6 subnetting
+- [ ] VLAN, STP, EtherChannel, dan enterprise switching
+- [ ] Static routing, OSPF, route filtering, dan redundancy
+- [ ] Firewall, VPN, NAT, ACL, dan network segmentation
+- [ ] Wireshark analysis, syslog, SNMP, NetFlow, dan monitoring
+- [ ] Python/Ansible untuk network automation
+- [ ] Infrastructure as Code dan CI/CD untuk network changes
+
+## GitHub
+
+- [vn002-tech](https://github.com/vn002-tech) — profil dan repository utama
+- [Network Engineering repositories](https://github.com/vn002-tech?tab=repositories) — proyek dan lab yang dipublikasikan
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vn002-tech/vn002-tech/main/assets/ai-engineering-pipeline.svg?cachebust=1787581477" width="100%" alt="AI Engineering Architecture Diagram" />
-
-<br/><br/>
-
-> **Data Foundation → Feature &amp; Embedding Engine → [ML &amp; Data Science · Deep Learning · LLM &amp; Automation] → FastAPI Serving → Autonomous Client**
-
-</div>
-
----
-
-### Telemetry Velocity &amp; Real-Time System Activity
-
-<div align="center">
-
-<!-- Cyber Speedster Racing Across Telemetry Waveform Track -->
-<img src="https://raw.githubusercontent.com/vn002-tech/vn002-tech/main/assets/ai-telemetry-track.svg?cachebust=1787581477" width="100%" alt="AI Inference Velocity Track with Cyber Car" />
-
-<br/><br/>
-
-<!-- Live GitHub Contribution Calendar (Warm Amber Gold on Dark Mode) -->
-<img src="https://ghchart.rshah.org/F59E0B/vn002-tech" width="100%" alt="vn002-tech Live GitHub Contribution Calendar" />
-
-</div>
-
-<br/><br/>
-
-<div align="center">
-
-<b>“Build systems that turn data into decisions.”</b><br/>
-<sub>— VAN · vn002-tech</sub>
-
-<br/><br/>
-
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090f1d,50:0f172a,100:1E3A5F&height=100&section=footer" width="100%" alt="Footer Wave" />
+**“Build reliable networks, verify every change, and document the journey.”**
 
 </div>

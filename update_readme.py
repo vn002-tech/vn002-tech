@@ -2,8 +2,7 @@
 """
 update_readme.py
 Programmatic generator for vn002-tech GitHub Profile README,
-Executive Deep Navy Slate & Warm Champagne Gold Architecture & SVGs.
-Engineered for perfect visibility and high contrast on GitHub Dark Mode.
+with network engineering focus and generated SVG assets.
 """
 
 from pathlib import Path
@@ -12,7 +11,7 @@ import time
 CACHE_KEY = int(time.time())
 
 
-def generate_svg_banner() -> str:
+def generate_network_banner() -> str:
     """
     Generates an executive Deep Navy Slate & Warm Champagne Gold SVG banner
     with 100% high contrast on GitHub Dark Mode.
@@ -197,7 +196,7 @@ def generate_svg_banner() -> str:
   <rect x="390" y="32" width="265" height="26" rx="13" fill="#1E293B" stroke="#0284C7" stroke-width="1.2"/>
   <circle cx="407" cy="45" r="3.5" fill="#38BDF8"/>
   <circle cx="407" cy="45" r="3.5" fill="#7DD3FC" class="anim-radar"/>
-  <text x="421" y="49" fill="#E0F2FE" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.2">AI ENGINEERING &amp; DATA SCIENCE</text>
+  <text x="421" y="49" fill="#E0F2FE" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.2">NETWORK ENGINEERING</text>
 
   <!-- Name & Identifier -->
   <text x="390" y="104" fill="#FFFFFF" class="font-title" font-size="42" font-weight="800" letter-spacing="2">VAN</text>
@@ -205,25 +204,25 @@ def generate_svg_banner() -> str:
   <text x="561" y="98" fill="#FDE68A" class="font-mono" font-size="12.5" font-weight="700" text-anchor="middle">vn002-tech</text>
 
   <!-- Primary Role -->
-  <text x="390" y="138" fill="#F8FAFC" class="font-title" font-size="18.5" font-weight="700" letter-spacing="1.5">AI ENGINEER</text>
-  <text x="390" y="162" fill="#94A3B8" class="font-title" font-size="13.5" font-weight="500">AI Engineering · Machine Learning &amp; Data Science · LLMs &amp; Automation</text>
+  <text x="390" y="138" fill="#F8FAFC" class="font-title" font-size="18.5" font-weight="700" letter-spacing="1.5">NETWORK ENGINEER</text>
+  <text x="390" y="162" fill="#94A3B8" class="font-title" font-size="13.5" font-weight="500">Network Engineering · Routing &amp; Switching · Automation &amp; Monitoring</text>
 
   <!-- Tech Stack Pills (Deep Marine Slate) -->
   <g transform="translate(390, 184)">
     <rect x="0" y="0" width="72" height="25" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="36" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">Python</text>
+    <text x="36" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">Cisco</text>
 
     <rect x="80" y="0" width="80" height="25" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="120" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">PyTorch</text>
+    <text x="120" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">OSPF</text>
 
     <rect x="168" y="0" width="102" height="25" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="219" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">Scikit-learn</text>
+    <text x="219" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">Ansible</text>
 
     <rect x="278" y="0" width="76" height="25" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="316" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">FastAPI</text>
+    <text x="316" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">Wireshark</text>
 
     <rect x="362" y="0" width="96" height="25" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <text x="410" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">PostgreSQL</text>
+    <text x="410" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">Grafana</text>
 
     <rect x="466" y="0" width="72" height="25" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1"/>
     <text x="502" y="17" fill="#F1F5F9" class="font-mono" font-size="11" font-weight="600" text-anchor="middle">Docker</text>
@@ -251,7 +250,7 @@ def generate_svg_banner() -> str:
 </svg>"""
 
 
-def generate_pillars_svg() -> str:
+def generate_network_focus_svg() -> str:
     """
     Generates a high-contrast 4-Card Vector Matrix SVG in Deep Navy Slate with Mineral accents:
     Glacier Steel | Champagne Amber | Deep Sage Teal | Terracotta Copper.
@@ -304,50 +303,50 @@ def generate_pillars_svg() -> str:
   <!-- Frame Background: Deep Navy Slate -->
   <rect x="2" y="2" width="996" height="144" rx="14" fill="#090F1D" stroke="#1E293B" stroke-width="1.5"/>
 
-  <!-- ================= CARD 1: ML & DATA SCIENCE (GLACIER STEEL) ================= -->
+  <!-- ================= CARD 1: SWITCHING ================= -->
   <g transform="translate(16, 14)">
     <rect width="230" height="120" rx="10" fill="url(#pil-navy-card)" stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.8"/>
     <circle cx="18" cy="20" r="4" fill="#38BDF8" class="anim-pulse"/>
-    <text x="28" y="24" fill="#7DD3FC" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="0.8">ML &amp; DATA SCIENCE</text>
-    <text x="16" y="49" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="700">Predictive &amp; Analytics</text>
-    <text x="16" y="73" fill="#94A3B8" class="font-sans" font-size="11">Feature Pipelines · XGBoost</text>
-    <text x="16" y="93" fill="#64748B" class="font-sans" font-size="10.5">Statistical EDA &amp; Metrics</text>
+    <text x="28" y="24" fill="#7DD3FC" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="0.8">SWITCHING</text>
+    <text x="16" y="49" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="700">Enterprise LAN</text>
+    <text x="16" y="73" fill="#94A3B8" class="font-sans" font-size="11">VLAN · STP · EtherChannel</text>
+    <text x="16" y="93" fill="#64748B" class="font-sans" font-size="10.5">Segmentation &amp; Redundancy</text>
   </g>
 
-  <!-- ================= CARD 2: DEEP LEARNING (CHAMPAGNE AMBER) ================= -->
+  <!-- ================= CARD 2: ROUTING ================= -->
   <g transform="translate(260, 14)">
     <rect width="230" height="120" rx="10" fill="url(#pil-navy-card)" stroke="#D97706" stroke-width="1.2" stroke-opacity="0.8"/>
     <circle cx="18" cy="20" r="4" fill="#FBBF24" class="anim-pulse"/>
-    <text x="28" y="24" fill="#FDE68A" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="0.8">DEEP LEARNING</text>
-    <text x="16" y="49" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="700">Neural Systems</text>
-    <text x="16" y="73" fill="#94A3B8" class="font-sans" font-size="11">PyTorch · Tensors</text>
-    <text x="16" y="93" fill="#64748B" class="font-sans" font-size="10.5">Dense Embeddings</text>
+    <text x="28" y="24" fill="#FDE68A" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="0.8">ROUTING</text>
+    <text x="16" y="49" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="700">Dynamic Routing</text>
+    <text x="16" y="73" fill="#94A3B8" class="font-sans" font-size="11">OSPF · EIGRP · Redistribution</text>
+    <text x="16" y="93" fill="#64748B" class="font-sans" font-size="10.5">Path Selection &amp; Failover</text>
   </g>
 
-  <!-- ================= CARD 3: LLMs & AUTOMATION (FOCAL SAGE TEAL) ================= -->
+  <!-- ================= CARD 3: AUTOMATION ================= -->
   <g transform="translate(504, 14)">
     <rect width="230" height="120" rx="10" fill="url(#pil-focal-card)" stroke="#2DD4BF" stroke-width="1.4" filter="url(#pil-card-glow)"/>
     <circle cx="18" cy="20" r="4" fill="#5EEAD4"/>
     <circle cx="18" cy="20" r="4" fill="#2DD4BF" class="anim-radar"/>
-    <text x="28" y="24" fill="#99F6E4" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="0.8">LLMs &amp; AUTOMATION</text>
-    <text x="16" y="49" fill="#FFFFFF" class="font-sans" font-size="13" font-weight="700">AI Automation</text>
-    <text x="16" y="73" fill="#CCFBF1" class="font-sans" font-size="11">RAG Pipelines · Vector DBs</text>
-    <text x="16" y="93" fill="#99F6E4" class="font-sans" font-size="10.5">Autonomous Workflows</text>
+    <text x="28" y="24" fill="#99F6E4" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="0.8">AUTOMATION</text>
+    <text x="16" y="49" fill="#FFFFFF" class="font-sans" font-size="13" font-weight="700">Network Automation</text>
+    <text x="16" y="73" fill="#CCFBF1" class="font-sans" font-size="11">Python · Ansible · Netmiko</text>
+    <text x="16" y="93" fill="#99F6E4" class="font-sans" font-size="10.5">Config &amp; Compliance</text>
   </g>
 
-  <!-- ================= CARD 4: MLOPS & SYSTEMS (TERRACOTTA COPPER) ================= -->
+  <!-- ================= CARD 4: OBSERVABILITY ================= -->
   <g transform="translate(748, 14)">
     <rect width="236" height="120" rx="10" fill="url(#pil-navy-card)" stroke="#EA580C" stroke-width="1.2" stroke-opacity="0.8"/>
     <circle cx="18" cy="20" r="4" fill="#FB923C" class="anim-pulse"/>
-    <text x="28" y="24" fill="#FDBA74" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="0.8">MLOps &amp; SYSTEMS</text>
-    <text x="16" y="49" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="700">Serving &amp; Production</text>
-    <text x="16" y="73" fill="#94A3B8" class="font-sans" font-size="11">FastAPI · Docker Runtime</text>
-    <text x="16" y="93" fill="#64748B" class="font-sans" font-size="10.5">ETL &amp; Data Integrity</text>
+    <text x="28" y="24" fill="#FDBA74" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="0.8">OBSERVABILITY</text>
+    <text x="16" y="49" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="700">Network Monitoring</text>
+    <text x="16" y="73" fill="#94A3B8" class="font-sans" font-size="11">SNMP · Syslog · NetFlow</text>
+    <text x="16" y="93" fill="#64748B" class="font-sans" font-size="10.5">Latency &amp; Packet Analysis</text>
   </g>
 </svg>"""
 
 
-def generate_pipeline_svg() -> str:
+def generate_network_flow_svg() -> str:
     """
     Generates a Multi-Tier AI Architecture SVG Diagram in Deep Navy Slate & Champagne Gold.
     """
@@ -414,18 +413,18 @@ def generate_pipeline_svg() -> str:
   <rect x="2" y="2" width="996" height="416" rx="16" fill="url(#pipe-navy-bg)" stroke="#1E293B" stroke-width="1.5"/>
 
   <!-- ================= SECTION LABELS ================= -->
-  <text x="35" y="32" fill="#64748B" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.5">TIER 1: DATA &amp; FEATURE FOUNDATION</text>
-  <text x="35" y="160" fill="#38BDF8" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.5">TIER 2: INTELLIGENCE &amp; MODELING BRANCHES (ML &amp; DATA SCIENCE · DL · LLM)</text>
-  <text x="35" y="300" fill="#FBBF24" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.5">TIER 3: SERVING, AGENTS &amp; AI AUTOMATION</text>
+  <text x="35" y="32" fill="#64748B" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.5">TIER 1: REQUIREMENTS &amp; DESIGN</text>
+  <text x="35" y="160" fill="#38BDF8" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.5">TIER 2: SWITCHING, ROUTING &amp; SECURITY</text>
+  <text x="35" y="300" fill="#FBBF24" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.5">TIER 3: VALIDATION, AUTOMATION &amp; MONITORING</text>
 
   <!-- ================= TIER 1: DATA FOUNDATION ================= -->
   <!-- 01. Ingestion -->
   <g transform="translate(35, 45)">
     <rect width="430" height="75" rx="10" fill="url(#pipe-navy-card)" stroke="#334155" stroke-width="1.2"/>
     <circle cx="22" cy="22" r="4" fill="#38BDF8" class="anim-pulse"/>
-    <text x="36" y="26" fill="#38BDF8" class="font-mono" font-size="11" font-weight="700">01. DATA INGESTION &amp; VALIDATION</text>
-    <text x="22" y="47" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="600">ETL Pipelines &amp; Schema Integrity</text>
-    <text x="22" y="65" fill="#94A3B8" class="font-sans" font-size="11">PostgreSQL · Automated Data Cleaning · Assertions</text>
+    <text x="36" y="26" fill="#38BDF8" class="font-mono" font-size="11" font-weight="700">01. REQUIREMENTS &amp; ADDRESSING</text>
+    <text x="22" y="47" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="600">Capacity, Segmentation &amp; IP Plan</text>
+    <text x="22" y="65" fill="#94A3B8" class="font-sans" font-size="11">VLANs · IPv4/IPv6 · Availability · Security</text>
   </g>
 
   <!-- Flow Line Tier 1 (1 to 2) -->
@@ -436,9 +435,9 @@ def generate_pipeline_svg() -> str:
   <g transform="translate(535, 45)">
     <rect width="430" height="75" rx="10" fill="url(#pipe-navy-card)" stroke="#D97706" stroke-width="1.2"/>
     <circle cx="22" cy="22" r="4" fill="#FBBF24" class="anim-pulse"/>
-    <text x="36" y="26" fill="#FBBF24" class="font-mono" font-size="11" font-weight="700">02. FEATURE &amp; EMBEDDING PIPELINE</text>
-    <text x="22" y="47" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="600">Encoders, Scaling &amp; Vectorization</text>
-    <text x="22" y="65" fill="#94A3B8" class="font-sans" font-size="11">Scikit-learn · Pandas · Dense Representations</text>
+    <text x="36" y="26" fill="#FBBF24" class="font-mono" font-size="11" font-weight="700">02. NETWORK DESIGN</text>
+    <text x="22" y="47" fill="#F8FAFC" class="font-sans" font-size="13" font-weight="600">Topology, Redundancy &amp; Routing</text>
+    <text x="22" y="65" fill="#94A3B8" class="font-sans" font-size="11">LAN/WAN · OSPF · HSRP · Firewall Policies</text>
   </g>
 
   <!-- Connectors from Tier 1 (02) down to Tier 2 (3 branches) -->
@@ -448,32 +447,32 @@ def generate_pipeline_svg() -> str:
 
   <!-- ================= TIER 2: 3 CORE INTELLIGENCE BRANCHES ================= -->
 
-  <!-- Branch A: ML & Data Science -->
+  <!-- Branch A: Switching -->
   <g transform="translate(35, 175)">
     <rect width="280" height="85" rx="10" fill="url(#pipe-navy-card)" stroke="#0284C7" stroke-width="1.2"/>
     <circle cx="20" cy="22" r="4" fill="#38BDF8" class="anim-pulse"/>
-    <text x="32" y="26" fill="#38BDF8" class="font-mono" font-size="10.5" font-weight="700">03A. ML &amp; DATA SCIENCE</text>
-    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Statistical Modeling &amp; Prediction</text>
-    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">XGBoost · Scikit-learn · EDA &amp; Analysis</text>
+    <text x="32" y="26" fill="#38BDF8" class="font-mono" font-size="10.5" font-weight="700">03A. SWITCHING</text>
+    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">VLAN &amp; Layer 2 Design</text>
+    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">STP · EtherChannel · Trunking</text>
   </g>
 
   <!-- Branch B: Deep Learning -->
   <g transform="translate(360, 175)">
     <rect width="280" height="85" rx="10" fill="url(#pipe-navy-card)" stroke="#D97706" stroke-width="1.2"/>
     <circle cx="20" cy="22" r="4" fill="#FBBF24" class="anim-pulse"/>
-    <text x="32" y="26" fill="#FBBF24" class="font-mono" font-size="10.5" font-weight="700">03B. DEEP LEARNING</text>
-    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Neural &amp; Dense Networks</text>
-    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">PyTorch · Tensors · Embeddings</text>
+    <text x="32" y="26" fill="#FBBF24" class="font-mono" font-size="10.5" font-weight="700">03B. ROUTING</text>
+    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Dynamic &amp; Policy Routing</text>
+    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">OSPF · EIGRP · Route Filtering</text>
   </g>
 
-  <!-- Branch C: LLM & AI Automation (FOCAL POINT) -->
+  <!-- Branch C: SECURITY & EDGE -->
   <g transform="translate(685, 175)">
     <rect width="280" height="85" rx="10" fill="url(#pipe-focal-card)" stroke="#2DD4BF" stroke-width="1.5" filter="url(#p-glow-teal)"/>
     <circle cx="20" cy="22" r="4" fill="#5EEAD4"/>
     <circle cx="20" cy="22" r="4" fill="#2DD4BF" class="anim-radar-teal"/>
-    <text x="32" y="26" fill="#99F6E4" class="font-mono" font-size="10.5" font-weight="700">03C. LLMs &amp; AUTOMATION</text>
-    <text x="20" y="49" fill="#FFFFFF" class="font-sans" font-size="12.5" font-weight="700">RAG &amp; Autonomous Agents</text>
-    <text x="20" y="68" fill="#CCFBF1" class="font-sans" font-size="10.5">Vector Search · Tool Use · Chains</text>
+    <text x="32" y="26" fill="#99F6E4" class="font-mono" font-size="10.5" font-weight="700">03C. SECURITY &amp; EDGE</text>
+    <text x="20" y="49" fill="#FFFFFF" class="font-sans" font-size="12.5" font-weight="700">Firewall &amp; Secure Access</text>
+    <text x="20" y="68" fill="#CCFBF1" class="font-sans" font-size="10.5">ACL · NAT · VPN · Segmentation</text>
   </g>
 
   <!-- Connectors from Tier 2 down to Tier 3 -->
@@ -487,32 +486,32 @@ def generate_pipeline_svg() -> str:
   <g transform="translate(35, 315)">
     <rect width="280" height="85" rx="10" fill="url(#pipe-navy-card)" stroke="#334155" stroke-width="1.2"/>
     <circle cx="20" cy="22" r="4" fill="#94A3B8" class="anim-pulse"/>
-    <text x="32" y="26" fill="#94A3B8" class="font-mono" font-size="10.5" font-weight="700">04. EVALUATION &amp; METRICS</text>
-    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Empirical Validation</text>
-    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">ROC-AUC · Recall · Benchmark Cost</text>
+    <text x="32" y="26" fill="#94A3B8" class="font-mono" font-size="10.5" font-weight="700">04. VALIDATION &amp; TESTING</text>
+    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Connectivity &amp; Failover</text>
+    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">Ping · Traceroute · Convergence</text>
   </g>
 
   <!-- 05. FastAPI Serving -->
   <g transform="translate(360, 315)">
     <rect width="280" height="85" rx="10" fill="url(#pipe-navy-card)" stroke="#EA580C" stroke-width="1.2"/>
     <circle cx="20" cy="22" r="4" fill="#FB923C" class="anim-pulse"/>
-    <text x="32" y="26" fill="#FB923C" class="font-mono" font-size="10.5" font-weight="700">05. FASTAPI SERVING</text>
-    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Async Inference Endpoints</text>
-    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">REST APIs · Docker Containerization</text>
+    <text x="32" y="26" fill="#FB923C" class="font-mono" font-size="10.5" font-weight="700">05. NETWORK AUTOMATION</text>
+    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Config &amp; Compliance</text>
+    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">Python · Ansible · Netmiko</text>
   </g>
 
-  <!-- 06. Autonomous AI Applications & UI -->
+  <!-- 06. Monitoring & Troubleshooting -->
   <g transform="translate(685, 315)">
     <rect width="280" height="85" rx="10" fill="url(#pipe-navy-card)" stroke="#D97706" stroke-width="1.2"/>
     <circle cx="20" cy="22" r="4" fill="#FBBF24" class="anim-pulse"/>
-    <text x="32" y="26" fill="#FBBF24" class="font-mono" font-size="10.5" font-weight="700">06. AI APPS &amp; AUTOMATION</text>
-    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Client UI &amp; Workflows</text>
-    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">Streamlit · Real-Time Trigger Agents</text>
+    <text x="32" y="26" fill="#FBBF24" class="font-mono" font-size="10.5" font-weight="700">06. MONITORING &amp; OPS</text>
+    <text x="20" y="49" fill="#F8FAFC" class="font-sans" font-size="12.5" font-weight="600">Health &amp; Troubleshooting</text>
+    <text x="20" y="68" fill="#94A3B8" class="font-sans" font-size="10.5">SNMP · Syslog · Grafana · Wireshark</text>
   </g>
 </svg>"""
 
 
-def generate_telemetry_track_svg() -> str:
+def generate_network_telemetry_svg() -> str:
     """
     Generates an executive Cyber Speedway Track SVG in Deep Navy Slate & Warm Amber.
     """
@@ -664,75 +663,88 @@ def generate_telemetry_track_svg() -> str:
 
 
 def generate_readme() -> str:
-    """Generates the comprehensive, professional GitHub Profile README engineered for GitHub Dark Mode."""
-    return f"""<div align="center">
+    """Generates a professional GitHub Profile README focused on network engineering."""
+    return """<div align="center">
 
-<img src="https://raw.githubusercontent.com/vn002-tech/vn002-tech/main/assets/ai-engineer-profile.svg?cachebust={CACHE_KEY}" width="100%" alt="VAN — AI Engineer Banner" />
+# VAN · Network Engineer
 
-<br/><br/>
+[![GitHub](https://img.shields.io/badge/GitHub-vn002--tech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vn002-tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![Email](https://img.shields.io/badge/Email-Contact-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wahidivansaputra@gmail.com)
 
-<!-- Animated Typing SVG (Radiant Warm Amber Gold Typography — 100% High Contrast on Dark Mode) -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=FBBF24&center=true&vCenter=true&width=760&lines=AI+Engineering+%7C+Machine+Learning+%26+Data+Science;LLMs+%C2%B7+RAG+%C2%B7+Deep+Learning+%26+AI+Automation;Python+%7C+PyTorch+%7C+Scikit-learn+%7C+FastAPI+%7C+Docker;From+Data+Pipelines+to+Production-Ready+AI+Systems" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<!-- Action & Contact Badges -->
-<a href="https://github.com/vn002-tech"><img src="https://img.shields.io/badge/GitHub-vn002--tech-1E293B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
-&nbsp;
-<a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-&nbsp;
-<a href="mailto:wahidivansaputra@gmail.com"><img src="https://img.shields.io/badge/Email-wahidivansaputra-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<br/><br/>
-
-<!-- 4-Pillar Core AI Engineering Matrix SVG Card -->
-<img src="https://raw.githubusercontent.com/vn002-tech/vn002-tech/main/assets/ai-pillars.svg?cachebust={CACHE_KEY}" width="100%" alt="4-Pillar Core AI Engineering Domains" />
+**Network Engineering · Routing & Switching · Network Automation · Infrastructure Monitoring**
 
 </div>
 
----
+## Ringkasan
 
-### End-to-End AI Engineering Architecture
+Profil ini berfokus pada perancangan, konfigurasi, pengujian, dan pemeliharaan jaringan. Saya tertarik membangun jaringan yang aman, terukur, mudah dipantau, dan dapat diotomatisasi.
+
+> Tujuan: mengembangkan kompetensi network engineering dari dasar LAN/WAN sampai enterprise infrastructure, observability, dan network automation.
+
+## Network Engineering Flow
+
+```text
+Requirements → Network Design → Lab Simulation → Configuration →
+Validation → Monitoring → Troubleshooting → Documentation
+```
+
+1. **Requirements** — kebutuhan pengguna, bandwidth, availability, keamanan, dan growth.
+2. **Design** — IP addressing, VLAN, routing, redundancy, dan segmentation.
+3. **Lab** — validasi topologi dengan Cisco Packet Tracer, GNS3, atau EVE-NG.
+4. **Configuration** — implementasi switch, router, firewall, dan layanan jaringan.
+5. **Validation** — ping, traceroute, routing table, VLAN, DHCP, DNS, dan failover test.
+6. **Monitoring** — traffic, latency, packet loss, CPU/memory, interface health, dan syslog.
+7. **Troubleshooting** — isolasi layer 1 sampai layer 7 dengan metode systematic.
+8. **Documentation** — topology, addressing plan, config backup, change log, dan runbook.
+
+## Core Skills
+
+| Area | Teknologi / Kompetensi |
+|---|---|
+| Switching | VLAN, trunking, STP, EtherChannel, LACP, spanning-tree troubleshooting |
+| Routing | Static routing, OSPF, RIP, EIGRP, route redistribution, path selection |
+| WAN & Edge | DHCP, DNS, NAT, ACL, VPN, firewall rules, WAN failover |
+| Network Services | IPv4 subnetting, IPv6 basics, DHCP, DNS, NTP, syslog |
+| Automation | Python, Netmiko, NAPALM, Ansible, config templating, API |
+| Monitoring | SNMP, Prometheus, Grafana, NetFlow, syslog, packet capture |
+| Tools | Cisco Packet Tracer, GNS3, Wireshark, Linux, Git, Docker |
+
+## Lab & Project Focus
+
+- **Enterprise LAN Lab** — VLAN, inter-VLAN routing, DHCP relay, ACL, dan trunk design.
+- **OSPF Redundancy Lab** — multi-area OSPF, route summarization, failover, dan convergence test.
+- **WAN/NAT Lab** — static NAT, PAT, ACL, VPN, dan internet-edge policy.
+- **Network Automation** — backup konfigurasi, compliance check, dan change deployment dengan Python/Ansible.
+- **Monitoring Lab** — SNMP, syslog, Grafana dashboard, alerting, latency, dan packet-loss monitoring.
+- **Troubleshooting Practice** — isolation scenario untuk STP loop, routing issue, DHCP failure, ACL denial, dan DNS problem.
+
+## Troubleshooting Method
+
+```text
+Define symptom → Verify scope → Check physical/logical layer →
+Review configuration & logs → Test hypothesis → Apply fix →
+Validate → Document root cause
+```
+
+## Learning Roadmap
+
+- [ ] TCP/IP deep dive dan IPv4/IPv6 subnetting
+- [ ] VLAN, STP, EtherChannel, dan enterprise switching
+- [ ] Static routing, OSPF, route filtering, dan redundancy
+- [ ] Firewall, VPN, NAT, ACL, dan network segmentation
+- [ ] Wireshark analysis, syslog, SNMP, NetFlow, dan monitoring
+- [ ] Python/Ansible untuk network automation
+- [ ] Infrastructure as Code dan CI/CD untuk network changes
+
+## GitHub
+
+- [vn002-tech](https://github.com/vn002-tech) — profil dan repository utama
+- [Network Engineering repositories](https://github.com/vn002-tech?tab=repositories) — proyek dan lab yang dipublikasikan
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vn002-tech/vn002-tech/main/assets/ai-engineering-pipeline.svg?cachebust={CACHE_KEY}" width="100%" alt="AI Engineering Architecture Diagram" />
-
-<br/><br/>
-
-> **Data Foundation → Feature &amp; Embedding Engine → [ML &amp; Data Science · Deep Learning · LLM &amp; Automation] → FastAPI Serving → Autonomous Client**
-
-</div>
-
----
-
-### Telemetry Velocity &amp; Real-Time System Activity
-
-<div align="center">
-
-<!-- Cyber Speedster Racing Across Telemetry Waveform Track -->
-<img src="https://raw.githubusercontent.com/vn002-tech/vn002-tech/main/assets/ai-telemetry-track.svg?cachebust={CACHE_KEY}" width="100%" alt="AI Inference Velocity Track with Cyber Car" />
-
-<br/><br/>
-
-<!-- Live GitHub Contribution Calendar (Warm Amber Gold on Dark Mode) -->
-<img src="https://ghchart.rshah.org/F59E0B/vn002-tech" width="100%" alt="vn002-tech Live GitHub Contribution Calendar" />
-
-</div>
-
-<br/><br/>
-
-<div align="center">
-
-<b>“Build systems that turn data into decisions.”</b><br/>
-<sub>— VAN · vn002-tech</sub>
-
-<br/><br/>
-
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090f1d,50:0f172a,100:1E3A5F&height=100&section=footer" width="100%" alt="Footer Wave" />
+**“Build reliable networks, verify every change, and document the journey.”**
 
 </div>
 """
@@ -744,24 +756,24 @@ def main():
     assets_dir.mkdir(parents=True, exist_ok=True)
 
     # 1. Update SVG Banner
-    svg_path = assets_dir / "ai-engineer-profile.svg"
-    svg_path.write_text(generate_svg_banner(), encoding="utf-8")
-    print(f"Generated animated SVG banner: {svg_path}")
+    svg_path = assets_dir / "network-engineer-profile.svg"
+    svg_path.write_text(generate_network_banner(), encoding="utf-8")
+    print(f"Generated network engineer SVG banner: {svg_path}")
 
     # 2. Update AI Pillars SVG
-    pillars_svg_path = assets_dir / "ai-pillars.svg"
-    pillars_svg_path.write_text(generate_pillars_svg(), encoding="utf-8")
-    print(f"Generated AI Pillars SVG: {pillars_svg_path}")
+    pillars_svg_path = assets_dir / "network-focus.svg"
+    pillars_svg_path.write_text(generate_network_focus_svg(), encoding="utf-8")
+    print(f"Generated network focus SVG: {pillars_svg_path}")
 
-    # 3. Update AI Engineering Pipeline SVG
-    pipeline_svg_path = assets_dir / "ai-engineering-pipeline.svg"
-    pipeline_svg_path.write_text(generate_pipeline_svg(), encoding="utf-8")
-    print(f"Generated AI Engineering pipeline SVG: {pipeline_svg_path}")
+    # 3. Update Network Engineering Flow SVG
+    pipeline_svg_path = assets_dir / "network-engineering-flow.svg"
+    pipeline_svg_path.write_text(generate_network_flow_svg(), encoding="utf-8")
+    print(f"Generated network engineering flow SVG: {pipeline_svg_path}")
 
     # 4. Update Cyber Car Telemetry Track SVG
-    track_svg_path = assets_dir / "ai-telemetry-track.svg"
-    track_svg_path.write_text(generate_telemetry_track_svg(), encoding="utf-8")
-    print(f"Generated Cyber Telemetry Speedway Track SVG: {track_svg_path}")
+    track_svg_path = assets_dir / "network-telemetry.svg"
+    track_svg_path.write_text(generate_network_telemetry_svg(), encoding="utf-8")
+    print(f"Generated network telemetry SVG: {track_svg_path}")
 
     # 5. Update README.md
     readme_path = root / "README.md"
