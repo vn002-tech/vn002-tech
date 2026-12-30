@@ -111,63 +111,62 @@
   <polygon points="840,0 1200,0 1200,240 960,310 800,310" fill="url(#ribbon-marine-right)"/>
   <line x1="840" y1="0" x2="1200" y2="240" stroke="#38BDF8" stroke-width="0.8" opacity="0.3"/>
 
-  <!-- ================= LEFT: BESPOKE CHAMPAGNE GOLD & GLACIER NEURAL LATTICE ================= -->
+  <!-- ================= LEFT: ANIMATED NETWORK TOPOLOGY ================= -->
   <circle cx="180" cy="155" r="135" fill="url(#gold-core-ambient)"/>
 
-  <g id="neural-lattice">
-    <!-- Synapses (Input -> Hidden 1) -->
-    <line x1="45" y1="95" x2="105" y2="75" stroke="#475569" stroke-width="1.5" class="anim-gold-flow"/>
-    <line x1="45" y1="95" x2="105" y2="125" stroke="#334155" stroke-width="1.2"/>
-    <line x1="30" y1="155" x2="105" y2="125" stroke="#F59E0B" stroke-width="1.8" class="anim-gold-flow"/>
-    <line x1="30" y1="155" x2="105" y2="185" stroke="#F59E0B" stroke-width="1.8" class="anim-gold-flow"/>
-    <line x1="45" y1="215" x2="105" y2="185" stroke="#334155" stroke-width="1.2"/>
-    <line x1="45" y1="215" x2="105" y2="235" stroke="#475569" stroke-width="1.5" class="anim-gold-flow"/>
+  <g id="network-topology">
+    <path id="packet-route" d="M55 155 H115 V85 H180 V155 H245 V85 H305" fill="none"/>
+    <path d="M55 155 H115 V85 H180 V155 H245 V85 H305" stroke="#334155" stroke-width="2"/>
+    <path d="M55 155 H115 V85 H180 V155 H245 V85 H305" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 5" class="anim-gold-flow"/>
+    <path d="M55 155 H115 V225 H180 V155 H245 V225 H305" stroke="#334155" stroke-width="2"/>
+    <path d="M55 155 H115 V225 H180 V155 H245 V225 H305" stroke="#F59E0B" stroke-width="2" stroke-dasharray="7 5" class="anim-gold-flow"/>
 
-    <!-- Synapses (Hidden 1 -> Central Core) -->
-    <line x1="105" y1="75" x2="180" y2="155" stroke="#D97706" stroke-width="1.8" opacity="0.9" class="anim-gold-flow"/>
-    <line x1="105" y1="125" x2="180" y2="155" stroke="#FBBF24" stroke-width="2.4" class="anim-gold-flow" filter="url(#gold-glow-filter)"/>
-    <line x1="105" y1="185" x2="180" y2="155" stroke="#FBBF24" stroke-width="2.4" class="anim-gold-flow" filter="url(#gold-glow-filter)"/>
-    <line x1="105" y1="235" x2="180" y2="155" stroke="#D97706" stroke-width="1.8" opacity="0.9" class="anim-gold-flow"/>
-
-    <!-- Synapses (Core -> Hidden 2) -->
-    <line x1="180" y1="155" x2="255" y2="85" stroke="#D97706" stroke-width="1.8" opacity="0.9" class="anim-gold-flow"/>
-    <line x1="180" y1="155" x2="255" y2="155" stroke="#FBBF24" stroke-width="2.6" class="anim-gold-flow" filter="url(#gold-glow-filter)"/>
-    <line x1="180" y1="155" x2="255" y2="225" stroke="#D97706" stroke-width="1.8" opacity="0.9" class="anim-gold-flow"/>
-
-    <!-- Synapses (Hidden 2 -> Output) -->
-    <line x1="255" y1="85" x2="315" y2="115" stroke="#475569" stroke-width="1.5" class="anim-gold-flow"/>
-    <line x1="255" y1="155" x2="315" y2="115" stroke="#F59E0B" stroke-width="1.5"/>
-    <line x1="255" y1="155" x2="315" y2="195" stroke="#F59E0B" stroke-width="1.5"/>
-    <line x1="255" y1="225" x2="315" y2="195" stroke="#475569" stroke-width="1.5" class="anim-gold-flow"/>
-
-    <!-- Tier 1 Nodes -->
-    <circle cx="45" cy="95" r="5" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
-    <circle cx="30" cy="155" r="6" fill="#1E293B" stroke="#F59E0B" stroke-width="2.2"/>
-    <circle cx="45" cy="215" r="5" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
-
-    <!-- Tier 2 Nodes -->
-    <circle cx="105" cy="75" r="5.5" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
-    <circle cx="105" cy="125" r="6.5" fill="#0F172A" stroke="#FBBF24" stroke-width="2.4" filter="url(#gold-glow-filter)"/>
-    <circle cx="105" cy="185" r="6.5" fill="#0F172A" stroke="#FBBF24" stroke-width="2.4" filter="url(#gold-glow-filter)"/>
-    <circle cx="105" cy="235" r="5.5" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
-
-    <!-- Central Quantum Core -->
-    <g class="anim-gold-orbit">
-      <circle cx="180" cy="155" r="26" fill="none" stroke="#FBBF24" stroke-width="1.2" stroke-dasharray="5 7" opacity="0.8"/>
-      <circle cx="180" cy="129" r="3" fill="#FDE68A"/>
-      <circle cx="180" cy="181" r="3" fill="#F59E0B"/>
+    <g transform="translate(55,155)">
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <line x1="-11" y1="0" x2="11" y2="0" stroke="#38BDF8"/>
+      <text x="0" y="30" fill="#94A3B8" class="font-mono" font-size="8" text-anchor="middle">CLIENT</text>
     </g>
-    <circle cx="180" cy="155" r="14" fill="#3B1D04" stroke="#FBBF24" stroke-width="2.8" class="anim-gold-pulse" filter="url(#gold-glow-filter)"/>
-    <circle cx="180" cy="155" r="5" fill="#FFFFFF"/>
-
-    <!-- Tier 3 Nodes -->
-    <circle cx="255" cy="85" r="5.5" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
-    <circle cx="255" cy="155" r="7" fill="#0F172A" stroke="#FBBF24" stroke-width="2.4" filter="url(#gold-glow-filter)"/>
-    <circle cx="255" cy="225" r="5.5" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
-
-    <!-- Tier 4 Output Nodes -->
-    <circle cx="315" cy="115" r="5.5" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
-    <circle cx="315" cy="195" r="5.5" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+    <g transform="translate(115,85)">
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.5"/>
+      <line x1="-11" y1="-4" x2="11" y2="-4" stroke="#2DD4BF"/><line x1="-11" y1="4" x2="11" y2="4" stroke="#2DD4BF"/>
+      <text x="0" y="-22" fill="#99F6E4" class="font-mono" font-size="8" text-anchor="middle">ACCESS</text>
+    </g>
+    <g transform="translate(115,225)">
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+      <path d="M-10 0 L0 -8 L10 0 L0 8 Z" fill="#FBBF24" opacity=".8"/>
+      <text x="0" y="30" fill="#FDE68A" class="font-mono" font-size="8" text-anchor="middle">ROUTER</text>
+    </g>
+    <g transform="translate(180,155)">
+      <circle r="22" fill="#3B1D04" stroke="#FBBF24" stroke-width="2.2" class="anim-gold-pulse" filter="url(#gold-glow-filter)"/>
+      <path d="M-11 -7 H11 V7 H-11 Z" fill="none" stroke="#FDE68A" stroke-width="1.2"/>
+      <path d="M-11 0 H11 M0 -7 V7" stroke="#FDE68A" stroke-width="1"/>
+      <text x="0" y="40" fill="#FDE68A" class="font-mono" font-size="8" text-anchor="middle">CORE SWITCH</text>
+    </g>
+    <g transform="translate(245,85)">
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#0F172A" stroke="#FB923C" stroke-width="1.5"/>
+      <path d="M-10 -7 L10 -7 L10 7 L-10 7 Z" fill="none" stroke="#FB923C"/>
+      <path d="M-10 0 H10 M0 -7 V7" stroke="#FB923C"/>
+      <text x="0" y="-22" fill="#FDBA74" class="font-mono" font-size="8" text-anchor="middle">FIREWALL</text>
+    </g>
+    <g transform="translate(245,225)">
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <circle cx="-7" cy="0" r="2" fill="#38BDF8"/><circle cx="0" cy="0" r="2" fill="#38BDF8"/><circle cx="7" cy="0" r="2" fill="#38BDF8"/>
+      <text x="0" y="30" fill="#94A3B8" class="font-mono" font-size="8" text-anchor="middle">MONITOR</text>
+    </g>
+    <g transform="translate(305,85)">
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.5"/>
+      <rect x="-9" y="-6" width="18" height="12" rx="2" fill="none" stroke="#2DD4BF"/>
+      <circle cx="0" cy="0" r="2" fill="#2DD4BF"/>
+      <text x="0" y="-22" fill="#99F6E4" class="font-mono" font-size="8" text-anchor="middle">SERVER</text>
+    </g>
+    <g transform="translate(305,225)">
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#0F172A" stroke="#64748B" stroke-width="1.5"/>
+      <path d="M-9 -6 H9 V6 H-9 Z" fill="none" stroke="#94A3B8"/>
+      <text x="0" y="30" fill="#94A3B8" class="font-mono" font-size="8" text-anchor="middle">BACKUP</text>
+    </g>
+    <circle r="5" fill="#67E8F9" filter="url(#gold-glow-filter)">
+      <animateMotion dur="5.5s" repeatCount="indefinite" rotate="auto"><mpath href="#packet-route"/></animateMotion>
+    </circle>
   </g>
 
   <!-- Vertical Divider -->
