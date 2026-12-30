@@ -36,13 +36,13 @@ Membangun jaringan yang aman, andal, mudah dipantau, dan dapat diotomatisasi—d
 
 ## Core Skills
 
-| Area | Kompetensi |
-|---|---|
-| Switching & Routing | VLAN, STP, EtherChannel, OSPF, EIGRP, redundancy |
-| WAN & Security | DHCP, DNS, NAT, ACL, VPN, firewall, segmentation |
-| Automation | Python, Ansible, Netmiko, config backup, compliance |
-| Monitoring | SNMP, Syslog, NetFlow, Grafana, packet analysis |
-| Tools | Cisco, GNS3/EVE-NG, Wireshark, Linux, Git, Docker |
+| | |
+|:--|:--|
+| **SWITCHING & ROUTING** | `VLAN` · `STP` · `EtherChannel` · `OSPF` · `EIGRP` |
+| **WAN & SECURITY** | `DHCP` · `DNS` · `NAT` · `ACL` · `VPN` · `Firewall` |
+| **AUTOMATION** | `Python` · `Ansible` · `Netmiko` · `Config Backup` |
+| **MONITORING** | `SNMP` · `Syslog` · `NetFlow` · `Grafana` · `Wireshark` |
+| **LAB & TOOLS** | `Cisco` · `GNS3 / EVE-NG` · `Linux` · `Git` · `Docker` |
 
 ## Lab Focus
 
