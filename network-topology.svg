@@ -1,0 +1,109 @@
+<svg width="1000" height="330" viewBox="0 0 1000 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090F1D"/><stop offset=".5" stop-color="#0F172A"/><stop offset="1" stop-color="#080D18"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+    @keyframes flow{to{stroke-dashoffset:-24}}
+    @keyframes pulse{0%,100%{opacity:.45;r:3.5px}50%{opacity:1;r:6px}}
+    .flow{stroke-dasharray:8 6;animation:flow 1.4s linear infinite}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+  </style>
+  <rect x="2" y="2" width="996" height="326" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="35" y="34" fill="#94A3B8" class="mono" font-size="11" font-weight="700" letter-spacing="1.4">ENTERPRISE NETWORK TOPOLOGY</text>
+  <text x="965" y="34" fill="#2DD4BF" class="mono" font-size="10" text-anchor="end">DNS · DHCP · VPN · PING · MONITORING</text>
+
+  <!-- Cloud / Internet -->
+  <g transform="translate(55,88)">
+    <path d="M18 44 C7 44 0 37 0 28 C0 19 7 12 16 12 C19 3 27 0 37 0 C49 0 58 8 60 19 C72 19 80 27 80 37 C80 42 76 44 70 44 Z" fill="#111C30" stroke="#38BDF8" stroke-width="1.6"/>
+    <text x="40" y="62" fill="#F8FAFC" class="sans" font-size="11" font-weight="700" text-anchor="middle">INTERNET</text>
+  </g>
+
+  <!-- Router -->
+  <g transform="translate(190,90)">
+    <rect x="0" y="0" width="92" height="48" rx="8" fill="#111C30" stroke="#38BDF8" stroke-width="1.6"/>
+    <circle cx="16" cy="24" r="4" fill="#38BDF8"/><circle cx="76" cy="24" r="4" fill="#38BDF8"/>
+    <line x1="24" y1="24" x2="68" y2="24" stroke="#38BDF8" stroke-width="2"/>
+    <text x="46" y="66" fill="#F8FAFC" class="sans" font-size="11" font-weight="700" text-anchor="middle">EDGE ROUTER</text>
+  </g>
+
+  <!-- Firewall -->
+  <g transform="translate(338,90)">
+    <rect x="0" y="0" width="92" height="48" rx="8" fill="#111C30" stroke="#FB923C" stroke-width="1.6"/>
+    <path d="M46 8 L68 16 V27 C68 38 58 43 46 47 C34 43 24 38 24 27 V16 Z" fill="#451A03" stroke="#FB923C" stroke-width="1.4"/>
+    <text x="46" y="66" fill="#F8FAFC" class="sans" font-size="11" font-weight="700" text-anchor="middle">FIREWALL</text>
+  </g>
+
+  <!-- Core switch -->
+  <g transform="translate(486,90)">
+    <rect x="0" y="0" width="92" height="48" rx="8" fill="#111C30" stroke="#FBBF24" stroke-width="1.6"/>
+    <g fill="#FBBF24">
+      <circle cx="14" cy="24" r="3"/><circle cx="28" cy="24" r="3"/><circle cx="42" cy="24" r="3"/><circle cx="56" cy="24" r="3"/><circle cx="70" cy="24" r="3"/>
+    </g>
+    <text x="46" y="66" fill="#F8FAFC" class="sans" font-size="11" font-weight="700" text-anchor="middle">CORE SWITCH</text>
+  </g>
+
+  <!-- Access switch -->
+  <g transform="translate(634,90)">
+    <rect x="0" y="0" width="92" height="48" rx="8" fill="#111C30" stroke="#2DD4BF" stroke-width="1.6"/>
+    <g fill="#2DD4BF">
+      <circle cx="14" cy="24" r="3"/><circle cx="28" cy="24" r="3"/><circle cx="42" cy="24" r="3"/><circle cx="56" cy="24" r="3"/><circle cx="70" cy="24" r="3"/>
+    </g>
+    <text x="46" y="66" fill="#F8FAFC" class="sans" font-size="11" font-weight="700" text-anchor="middle">ACCESS SWITCH</text>
+  </g>
+
+  <!-- Server -->
+  <g transform="translate(805,88)">
+    <rect x="0" y="0" width="62" height="52" rx="7" fill="#111C30" stroke="#2DD4BF" stroke-width="1.6"/>
+    <rect x="10" y="9" width="42" height="12" rx="2" fill="#0F172A" stroke="#334155"/>
+    <rect x="10" y="31" width="42" height="12" rx="2" fill="#0F172A" stroke="#334155"/>
+    <circle cx="44" cy="15" r="2" fill="#2DD4BF"/><circle cx="44" cy="37" r="2" fill="#2DD4BF"/>
+    <text x="31" y="68" fill="#F8FAFC" class="sans" font-size="11" font-weight="700" text-anchor="middle">SERVER</text>
+  </g>
+
+  <!-- Cables -->
+  <path d="M135 114 H190 M282 114 H338 M430 114 H486 M578 114 H634 M726 114 H805" stroke="#334155" stroke-width="2.2"/>
+  <path d="M135 114 H190 M282 114 H338 M430 114 H486 M578 114 H634 M726 114 H805" stroke="#38BDF8" stroke-width="2" class="flow"/>
+
+  <!-- PC / Laptop -->
+  <g transform="translate(620,210)">
+    <rect x="0" y="0" width="74" height="46" rx="5" fill="#111C30" stroke="#38BDF8" stroke-width="1.5"/>
+    <rect x="7" y="7" width="60" height="31" rx="2" fill="#0F172A" stroke="#334155"/>
+    <line x1="37" y1="46" x2="37" y2="54" stroke="#38BDF8" stroke-width="2"/>
+    <line x1="22" y1="54" x2="52" y2="54" stroke="#38BDF8" stroke-width="2"/>
+    <text x="37" y="72" fill="#F8FAFC" class="sans" font-size="10" font-weight="700" text-anchor="middle">PC CLIENT</text>
+  </g>
+
+  <!-- Hub -->
+  <g transform="translate(735,210)">
+    <rect x="0" y="0" width="74" height="46" rx="8" fill="#111C30" stroke="#94A3B8" stroke-width="1.5"/>
+    <g fill="#94A3B8"><circle cx="15" cy="23" r="3"/><circle cx="29" cy="23" r="3"/><circle cx="43" cy="23" r="3"/><circle cx="57" cy="23" r="3"/></g>
+    <text x="37" y="72" fill="#F8FAFC" class="sans" font-size="10" font-weight="700" text-anchor="middle">HUB</text>
+  </g>
+
+  <!-- PC second -->
+  <g transform="translate(850,210)">
+    <rect x="0" y="0" width="74" height="46" rx="5" fill="#111C30" stroke="#38BDF8" stroke-width="1.5"/>
+    <rect x="7" y="7" width="60" height="31" rx="2" fill="#0F172A" stroke="#334155"/>
+    <line x1="37" y1="46" x2="37" y2="54" stroke="#38BDF8" stroke-width="2"/>
+    <line x1="22" y1="54" x2="52" y2="54" stroke="#38BDF8" stroke-width="2"/>
+    <text x="37" y="72" fill="#F8FAFC" class="sans" font-size="10" font-weight="700" text-anchor="middle">PC CLIENT</text>
+  </g>
+
+  <!-- Access-to-clients cables -->
+  <path d="M680 138 V178 H657 V210 M680 178 H772 V210 M680 178 H887 V210" stroke="#334155" stroke-width="2"/>
+  <path d="M680 138 V178 H657 V210 M680 178 H772 V210 M680 178 H887 V210" stroke="#2DD4BF" stroke-width="1.8" class="flow"/>
+
+  <!-- Service labels -->
+  <g transform="translate(55,245)">
+    <rect width="500" height="50" rx="9" fill="#111C30" stroke="#334155"/>
+    <circle cx="18" cy="25" r="4" fill="#38BDF8" class="pulse"/>
+    <text x="31" y="29" fill="#CBD5E1" class="mono" font-size="10">DNS · DHCP · PING · TRACEROUTE · VPN · ACL · NAT · SNMP · SYSLOG</text>
+  </g>
+</svg>

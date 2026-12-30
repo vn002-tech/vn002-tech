@@ -40,7 +40,7 @@
 
 <div align="center">
 
-![Network Topology](assets/network-topology.svg)
+<img src="assets/network-topology.svg" width="100%" alt="Topologi jaringan dengan internet, router, firewall, switch, hub, PC, dan server"/>
 
 </div>
 
