@@ -36,6 +36,14 @@
 |:--|:--|:--|:--|:--|
 | IP plan · VLAN · Routing | Konfigurasi · Firewall · HA | Ping · Traceroute · Failover | Monitoring · Logs · Troubleshoot | QoS · Capacity · Automation |
 
+## Topologi Jaringan
+
+<div align="center">
+
+![Network Topology](assets/network-topology.svg)
+
+</div>
+
 ## Core Skills
 
 | | |
