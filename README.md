@@ -1,22 +1,18 @@
 <div align="center">
 
-# VAN · Network Engineer
-
-[![GitHub](https://img.shields.io/badge/GitHub-vn002--tech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vn002-tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Email](https://img.shields.io/badge/Email-Contact-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wahidivansaputra@gmail.com)
-
-**Network Engineering · Routing & Switching · Network Automation · Infrastructure Monitoring**
+<img src="assets/network-engineer-profile.svg" width="100%" alt="VAN Network Engineer"/>
 
 </div>
 
-<div align="center">
+## Network Engineering
 
-![Network Engineer Banner](assets/network-engineer-profile.svg)
+**Routing & Switching** · **Network Automation** · **Infrastructure Monitoring**
 
-![Network Engineering Core Domains](assets/network-focus.svg)
+<a href="https://github.com/vn002-tech"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-vn002--tech-0F172A?style=flat-square&logo=github&logoColor=38BDF8"/></a>
+<a href="https://linkedin.com"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-CONNECT-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8"/></a>
+<a href="mailto:wahidivansaputra@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-CONTACT-0F172A?style=flat-square&logo=gmail&logoColor=FBBF24"/></a>
 
-</div>
+---
 
 ## Network Engineering Flow
 
