@@ -28,11 +28,13 @@
 
 </div>
 
-## Fokus
+## Fokus Utama
 
-Membangun jaringan yang aman, andal, mudah dipantau, dan dapat diotomatisasi—dari perancangan hingga operasi.
+**Mendesain jaringan yang aman, stabil, mudah dipantau, dan siap diotomatisasi.**
 
-**Plan → Build → Validate → Monitor → Improve**
+| DESAIN | BUILD | VALIDASI | OPERASI | OPTIMASI |
+|:--|:--|:--|:--|:--|
+| IP plan · VLAN · Routing | Konfigurasi · Firewall · HA | Ping · Traceroute · Failover | Monitoring · Logs · Troubleshoot | QoS · Capacity · Automation |
 
 ## Core Skills
 
