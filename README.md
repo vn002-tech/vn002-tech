@@ -4,7 +4,11 @@
 
 </div>
 
-## Network Engineering
+<div align="center">
+
+<img src="assets/network-section-heading.svg" width="100%" alt="Network Engineering"/>
+
+</div>
 
 **Routing & Switching** · **Network Automation** · **Infrastructure Monitoring**
 
@@ -14,9 +18,9 @@
 
 ---
 
-## Network Engineering Flow
-
 <div align="center">
+
+<img src="assets/network-section-flow.svg" width="100%" alt="Network Engineering Flow"/>
 
 ![Animated Network Engineering Flow](assets/network-engineering-flow.svg)
 
